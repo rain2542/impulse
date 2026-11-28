@@ -1,0 +1,38 @@
+name: Japanese Windows test build
+
+on:
+  push:
+    branches: [ja-test-build]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@v5
+        with:
+          package_json_file: web/panel/package.json
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Build the remote panel
+        shell: pwsh
+        run: ./scripts/panel.ps1
+
+      - name: Build Impulse
+        run: cargo build --release --locked --package impulse --bin Impulse
+
+      - name: Upload Windows executable
+        uses: actions/upload-artifact@v7
+        with:
+          name: Impulse-ja-Windows
+          path: target/release/Impulse.exe
+          if-no-files-found: error
