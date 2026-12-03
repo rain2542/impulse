@@ -31,7 +31,7 @@ failure-not-running = 制限時間内にゲームが起動しませんでした�
 failure-external-launch = このトレーナーは手動で起動したゲームでのみ動作します。ゲームを起動してから「起動 + アタッチ」を押してください
 failure-game-exited = トレーナーが読み込まれる前にゲームが終了しました
 failure-refused = 拒否されました
-# failure-elevated = the game runs as administrator: restart Impulse as administrator
+failure-elevated = ゲームが管理者権限で実行されています。Impulseを管理者権限で再起動してください
 failure-protected = ゲームの保護機能によってトレーナーがブロックされています
 failure-needs-64 = このトレーナーにはゲームの64ビット版が必要です。64ビット版を起動してください
 failure-needs-32 = このトレーナーにはゲームの32ビット版が必要です。32ビット版を起動してください
@@ -56,7 +56,7 @@ page-add-game = ゲームを追加
 page-get-on = { $store } で入手
 page-add-manually = ゲームを手動で追加…
 page-signed-out = 未ログイン
-# page-admin = Running as administrator: games run as administrator attach too
+page-admin = 管理者権限で実行中：管理者権限で実行されているゲームにもアタッチできます
 page-overlay = オーバーレイ
 page-star = お気に入り
 page-folder = ゲームのフォルダを開く
@@ -234,12 +234,12 @@ run-unconfirmed-ask-hint = ゲームのビルドがトレーナーの対応ビ�
 run-outside-title = ゲームを手動で起動してください
 run-outside-body = このトレーナーはImpulse以外から起動したゲームにのみアタッチできますが、ゲームが実行されていません。ゲームを起動し、読み込みが完了してから「起動 + アタッチ」を押してください。
 run-outside-start = ゲームを起動
-# run-elevate-title = Game runs as administrator
-# run-elevate-body = Impulse has to run as administrator too to attach to it, its hotkeys and overlay included.
-# run-elevate-restart = Restart as administrator
-# run-rival-wait = Waiting for { $app } to close
-# run-rival-close = Close { $app }
-# run-rival-elevated = { $app } runs as administrator: close it yourself, then launch again
+run-elevate-title = ゲームが管理者権限で実行されています
+run-elevate-body = ゲームにアタッチしてホットキーやオーバーレイを使用するには、Impulseも管理者権限で実行する必要があります。
+run-elevate-restart = 管理者として再起動
+run-rival-wait = { $app } の終了待ち
+run-rival-close = { $app } を終了
+run-rival-elevated = { $app } は管理者権限で実行されています。手動で終了してから、再度起動してください
 
 ## Map
 
